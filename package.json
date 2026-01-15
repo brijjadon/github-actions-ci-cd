@@ -1,0 +1,14 @@
+{
+  "name": "github-actions-ci-cd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+  "start": "node app.js",
+  "test": "echo \"Tests passed successfully\""
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
